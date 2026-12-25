@@ -1,0 +1,4 @@
+# TV address and access token (personal, never commit)
+frame_config.json
+frame_token.txt
+__pycache__/
