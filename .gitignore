@@ -2,3 +2,7 @@
 frame_config.json
 frame_token.txt
 __pycache__/
+# control panel: pretend-TV storage, thumbnail cache, local tooling
+demo_tv/
+.thumb_cache/
+.claude/
